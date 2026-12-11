@@ -1,6 +1,6 @@
 # Claude Duet Kit
 
-[![Claude Duet Kit](guia/assets/banner-es.jpg)](https://inematds.github.io/claude-duet-kit/guia/es/)
+[![Claude Duet Kit](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-duet-kit/guia/es/)
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Quieres que tu asistente adelante el trabajo y te consulte en las decisiones imp
 
 ## Guía de uso
 
-[Guía de uso](https://inematds.github.io/claude-duet-kit/guia/es/) · [Ver el curso](https://inematds.github.io/claude-duet-v73/es/)
+[Guía de uso](https://linnoff88-dev.github.io/arckhe-claude-duet-kit/guia/es/) · [Ver el curso](https://linnoff88-dev.github.io/arckhe-claude-duet-kit/claude-duet-v73/es/)
 
 ### Copiar la solicitud
 
@@ -27,7 +27,7 @@ Quieres que tu asistente adelante el trabajo y te consulte en las decisiones imp
 Para leer y pegar las plantillas, basta con abrir la guía o los archivos de este repositorio. Para ejecutar las herramientas locales, usa Python 3 con la biblioteca estándar. Puedes ejecutar los ejemplos directamente desde la raíz del repositorio clonado.
 
 ```sh
-git clone https://github.com/inematds/claude-duet-kit.git
+git clone https://github.com/linnoff88-dev/arckhe-claude-duet-kit.git
 cd claude-duet-kit
 python3 ferramentas/montar_regras.py es/exemplos/minhas-regras.json --lang es
 python3 ferramentas/checar_skill.py es/skills/promessas-da-semana/SKILL.md --lang es
@@ -64,4 +64,4 @@ La disponibilidad, las áreas, el comportamiento y los límites de Duet se descr
 
 [Documentación oficial](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) · [Conoce el producto](https://claude.com/product/claude-duet)
 
-Material independiente de INEMA.CLUB, abierto y gratuito.
+Material independiente de ARCKHÉ AI, abierto y gratuito.

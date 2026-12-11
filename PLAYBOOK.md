@@ -31,7 +31,7 @@ Use Git e Python 3. A bancada foi testada no Ubuntu 24.04 com Python 3.12.3. O k
 
 ## Da pasta vazia à primeira revisão
 
-1. **Abra sua bancada.** 🧠 Em uma pasta vazia, rode `git clone https://github.com/inematds/claude-duet-kit.git .`. Rode `python3 -m unittest` e confirme `Ran 8 tests` e `OK`.
+1. **Abra sua bancada.** 🧠 Em uma pasta vazia, rode `git clone https://github.com/linnoff88-dev/arckhe-claude-duet-kit.git .`. Rode `python3 -m unittest` e confirme `Ran 8 tests` e `OK`.
 2. **Mapeie uma fonte.** 🧠 Copie o pedido de [entrevista](prompts/entrevista.md) para o Duet. Confirme o resumo com o [mapa](prompts/mapa-onde-mora.md). O resultado inclui assunto, app, responsável e frequência. A primeira conexão tem relação com o rascunho que você quer.
 3. **Defina o limite de ação.** ⚙️ Rode `python3 ferramentas/montar_regras.py exemplos/minhas-regras.json`. Confira o texto de aprovação, rascunho e silêncio das 18:00 às 09:00. Se usar preferências próprias, copie o exemplo para `minhas-regras.json`, edite e rode `python3 ferramentas/montar_regras.py`.
 4. **Adapte uma habilidade.** 🧠 Copie [o modelo](skills/MODELO-SKILL.md) para o seu `SKILL.md` e descreva a entrega que quer repetir. ⚙️ Rode `python3 ferramentas/checar_skill.py skills/promessas-da-semana/SKILL.md` e confira o `OK` nas quatro seções. Repita com o seu arquivo. Faça o primeiro ensaio com notas pequenas e autorizadas.

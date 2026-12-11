@@ -1,6 +1,6 @@
 # Claude Duet Kit
 
-[![Claude Duet Kit](guia/assets/banner-en.jpg)](https://inematds.github.io/claude-duet-kit/guia/en/)
+[![Claude Duet Kit](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-duet-kit/guia/en/)
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ You want your assistant to move work forward and bring you in for important deci
 
 ## User guide
 
-[User guide](https://inematds.github.io/claude-duet-kit/guia/en/) · [View the course](https://inematds.github.io/claude-duet-v73/en/)
+[User guide](https://linnoff88-dev.github.io/arckhe-claude-duet-kit/guia/en/) · [View the course](https://linnoff88-dev.github.io/arckhe-claude-duet-kit/claude-duet-v73/en/)
 
 ### Copy the prompt
 
@@ -27,7 +27,7 @@ You want your assistant to move work forward and bring you in for important deci
 To read and paste the templates, open the guide or the files in this repository. To run the local tools, use Python 3 with the standard library. You can run the examples directly from the root of the cloned repository.
 
 ```sh
-git clone https://github.com/inematds/claude-duet-kit.git
+git clone https://github.com/linnoff88-dev/arckhe-claude-duet-kit.git
 cd claude-duet-kit
 python3 ferramentas/montar_regras.py en/exemplos/minhas-regras.json --lang en
 python3 ferramentas/checar_skill.py en/skills/promessas-da-semana/SKILL.md --lang en
@@ -64,4 +64,4 @@ The descriptions of Duet’s availability, work areas, behavior, and limits come
 
 [Official documentation](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) · [Explore the product](https://claude.com/product/claude-duet)
 
-Independent material from INEMA.CLUB, open and free.
+Independent material from ARCKHÉ AI, open and free.
